@@ -1,3 +1,4 @@
 #### Information relevant to an index html pages
 
 - http://stackoverflow.com/questions/21098865/text-javascript-vs-application-javascript
+- https://github.com/audreyr/favicon-cheat-sheet
